@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases (runtime, may contain user data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Backend runtime artefacts
+backend/sanitizeme.db
+backend/data/cache/
+backend/logs/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+*.jks
+*.keystore
+
+# Next.js / Node
+node_modules/
+.next/
+out/
+.vercel/
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/
+
+# OSINT scan outputs (personal results, never commit)
+*_results.txt
+*_scan.txt
+dsremo*.txt

@@ -1,0 +1,3323 @@
+[
+  {
+    "name": "Facebook",
+    "domain": "facebook.com",
+    "opt_out_url": "https://www.facebook.com/help/delete_account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account deletion takes up to 90 days. Download your data first via Settings > Your Facebook Information.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Instagram",
+    "domain": "instagram.com",
+    "opt_out_url": "https://www.instagram.com/accounts/remove/request/permanent/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "30-day grace period before permanent deletion. Must log in from browser, not app.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Twitter / X",
+    "domain": "twitter.com",
+    "opt_out_url": "https://twitter.com/settings/account/deactivation",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "30-day deactivation window before permanent deletion. Also visit x.com/settings/account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "LinkedIn",
+    "domain": "linkedin.com",
+    "opt_out_url": "https://www.linkedin.com/psettings/account-management",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account Preferences > Account Management > Close Account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "TikTok",
+    "domain": "tiktok.com",
+    "opt_out_url": "https://www.tiktok.com/setting/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Manage Account > Delete Account. 30-day grace period.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Snapchat",
+    "domain": "snapchat.com",
+    "opt_out_url": "https://accounts.snapchat.com/accounts/delete_account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "30-day deactivation before permanent deletion.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "WhatsApp",
+    "domain": "whatsapp.com",
+    "opt_out_url": "https://faq.whatsapp.com/general/account-and-profile/how-to-delete-your-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA",
+      "DPDP"
+    ],
+    "notes": "Settings > Account > Delete My Account. Data retained for 90 days post-deletion.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Telegram",
+    "domain": "telegram.org",
+    "opt_out_url": "https://my.telegram.org/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Instant deletion via web portal. Or set auto-delete timer in Settings.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Reddit",
+    "domain": "reddit.com",
+    "opt_out_url": "https://www.reddit.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Scroll to bottom of Account Settings > Delete Account. Posts remain unless manually deleted.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Pinterest",
+    "domain": "pinterest.com",
+    "opt_out_url": "https://www.pinterest.com/settings/account-deactivation/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Deactivate Account. GDPR deletion: privacy@pinterest.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "YouTube",
+    "domain": "youtube.com",
+    "opt_out_url": "https://myaccount.google.com/delete-services-or-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Managed via Google Account. Can delete YouTube channel only, or full Google Account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Tumblr",
+    "domain": "tumblr.com",
+    "opt_out_url": "https://www.tumblr.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Everything. GDPR: privacy@tumblr.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "VK (VKontakte)",
+    "domain": "vk.com",
+    "opt_out_url": "https://vk.com/settings?act=deactivate",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Profile > Delete Page. 7-month reactivation window.",
+    "region": "EU",
+    "sector": "social_media"
+  },
+  {
+    "name": "WeChat",
+    "domain": "wechat.com",
+    "opt_out_url": "https://help.wechat.com/cgi-bin/micromsg-bin/oshelpcenter?opcode=2&lang=en&plat=ios&id=1208114z6zeE140831uMfy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Me > Settings > Account Security > WeChat Account Cancellation. Wait 72 hours, check no assets.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Weibo",
+    "domain": "weibo.com",
+    "opt_out_url": "https://weibo.com/signup/v5/cancellation",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account Cancellation page. Requires identity verification and 30-day quiet period.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Line",
+    "domain": "line.me",
+    "opt_out_url": "https://help2.line.me/line/android/pc?lang=en&contentId=10009656",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Account > Delete Account. Also at account.line.biz",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "KakaoTalk",
+    "domain": "kakaocorp.com",
+    "opt_out_url": "https://accounts.kakao.com/weblogin/find_id?lang=en",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > More > Sign Out / Unregister. Privacy: https://privacy.kakao.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Discord",
+    "domain": "discord.com",
+    "opt_out_url": "https://discord.com/channels/@me",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "User Settings (gear icon) > My Account > Delete Account. Or GDPR request at dis.gd/privacy",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Mastodon",
+    "domain": "mastodon.social",
+    "opt_out_url": "https://mastodon.social/settings/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Account > Delete Account. URL varies by instance.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "BeReal",
+    "domain": "bere.al",
+    "opt_out_url": "https://help.bereal.com/hc/en-us/articles/360004698878",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Profile > Three dots > Delete My Account. Privacy: privacy@bereal.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Clubhouse",
+    "domain": "joinclubhouse.com",
+    "opt_out_url": "https://www.joinclubhouse.com/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Quora",
+    "domain": "quora.com",
+    "opt_out_url": "https://www.quora.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy > Delete Account. GDPR: privacy@quora.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Medium",
+    "domain": "medium.com",
+    "opt_out_url": "https://medium.com/me/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Security and apps > Delete account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Stack Overflow",
+    "domain": "stackoverflow.com",
+    "opt_out_url": "https://stackoverflow.com/users/delete/current",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Settings > Delete Profile. Contributions remain as anonymous.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "GitHub",
+    "domain": "github.com",
+    "opt_out_url": "https://github.com/settings/admin",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete this account. Forks remain, contributions shown anonymously.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "GitLab",
+    "domain": "gitlab.com",
+    "opt_out_url": "https://gitlab.com/-/profile/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "User Settings > Account > Delete account. Owned namespaces must be transferred first.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Flickr",
+    "domain": "flickr.com",
+    "opt_out_url": "https://www.flickr.com/account/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account settings > Delete your Flickr account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Nextdoor",
+    "domain": "nextdoor.com",
+    "opt_out_url": "https://nextdoor.com/settings/privacy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy & Legal > Deactivate or delete account.",
+    "region": "US",
+    "sector": "social_media"
+  },
+  {
+    "name": "Twitch",
+    "domain": "twitch.tv",
+    "opt_out_url": "https://www.twitch.tv/settings/security",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Security and Privacy > Disable Account.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Threads (Meta)",
+    "domain": "threads.net",
+    "opt_out_url": "https://help.instagram.com/769983657850450",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Threads deactivation keeps account. Full deletion requires deleting Instagram account. App > Settings > Account > Delete Profile.",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Lemon8 (ByteDance)",
+    "domain": "lemon8-app.com",
+    "opt_out_url": "https://www.lemon8-app.com/privacy-policy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "App: Profile > Settings > Delete Account. Privacy: privacy@lemon8-app.com",
+    "region": "GLOBAL",
+    "sector": "social_media"
+  },
+  {
+    "name": "Tinder",
+    "domain": "tinder.com",
+    "opt_out_url": "https://account.gotinder.com/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account deletion via app: Settings > Delete Account. Also at account.gotinder.com/delete.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Bumble",
+    "domain": "bumble.com",
+    "opt_out_url": "https://bumble.com/en/help/how-do-i-delete-my-bumble-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Settings > Delete Account. Takes up to 30 days.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "OkCupid",
+    "domain": "okcupid.com",
+    "opt_out_url": "https://www.okcupid.com/settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. privacy@okcupid.com for GDPR.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Hinge",
+    "domain": "hinge.co",
+    "opt_out_url": "https://hingeapp.zendesk.com/hc/en-us/articles/360023853752",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Match.com",
+    "domain": "match.com",
+    "opt_out_url": "https://www.match.com/registration/cancel.aspx",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Must cancel subscription first, then delete account via Settings > My Account.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Badoo",
+    "domain": "badoo.com",
+    "opt_out_url": "https://badoo.com/privacy-rights/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Delete Account. Or submit deletion at badoo.com/privacy-rights/",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Plenty of Fish",
+    "domain": "pof.com",
+    "opt_out_url": "https://www.pof.com/deleteaccount.aspx",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Direct deletion URL. Privacy: privacypolicyus@pof.com",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "eHarmony",
+    "domain": "eharmony.com",
+    "opt_out_url": "https://www.eharmony.com/settings/account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Delete Account. May need to call customer service.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Grindr",
+    "domain": "grindr.com",
+    "opt_out_url": "https://help.grindr.com/hc/en-us/articles/360001701894",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Settings > Deactivate/Delete. privacy@grindr.com",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Zoosk",
+    "domain": "zoosk.com",
+    "opt_out_url": "https://www.zoosk.com/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. Also email privacy@zoosk.com",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Coffee Meets Bagel",
+    "domain": "coffeemeetsbagel.com",
+    "opt_out_url": "https://coffeemeetsbagel.com/settings/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Remove Account.",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Shaadi.com",
+    "domain": "shaadi.com",
+    "opt_out_url": "https://www.shaadi.com/settings/delete-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Settings > Delete Profile. Or email privacy@shaadi.com",
+    "region": "IN",
+    "sector": "dating"
+  },
+  {
+    "name": "Jeevansaathi",
+    "domain": "jeevansaathi.com",
+    "opt_out_url": "https://www.jeevansaathi.com/jsinfopages/deleteaccount.shtml",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Account > Delete Account. Or contact cs@jeevansaathi.com",
+    "region": "IN",
+    "sector": "dating"
+  },
+  {
+    "name": "TrulyMadly",
+    "domain": "trulymadly.com",
+    "opt_out_url": "https://trulymadly.com/settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Settings > Delete Account. Email: support@trulymadly.com",
+    "region": "IN",
+    "sector": "dating"
+  },
+  {
+    "name": "Feeld",
+    "domain": "feeld.co",
+    "opt_out_url": "https://support.feeld.co/hc/en-us/articles/360009660753",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Profile > Settings > Delete Account. GDPR: privacy@feeld.co",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Her (LGBTQ+)",
+    "domain": "weareher.com",
+    "opt_out_url": "https://weareher.com/privacy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "App Settings > Delete Account. privacy@weareher.com",
+    "region": "GLOBAL",
+    "sector": "dating"
+  },
+  {
+    "name": "Steam (Valve)",
+    "domain": "store.steampowered.com",
+    "opt_out_url": "https://help.steampowered.com/en/faqs/view/0D0C-F3E1-8A16-38AE",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Steam Support > Games, Software, etc. > Steam > Account > Delete My Steam Account. GDPR: steamdatarequests@valvesoftware.com",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Epic Games",
+    "domain": "epicgames.com",
+    "opt_out_url": "https://www.epicgames.com/help/en-US/c-Category_TechnicalSupport/c-Category_SelfServiceSupport/how-do-i-delete-my-epic-games-account-a000084460",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > General > Request Account Delete. 14-day waiting period.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Riot Games",
+    "domain": "riotgames.com",
+    "opt_out_url": "https://support.riotgames.com/hc/en-us/articles/360037498232",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Submit via support ticket. GDPR portal: privacyportal-eu.onetrust.com",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Roblox",
+    "domain": "roblox.com",
+    "opt_out_url": "https://www.roblox.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "info@roblox.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Must email info@roblox.com for deletion request. GDPR portal: privacyportal-eu.onetrust.com",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Blizzard / Battle.net",
+    "domain": "battle.net",
+    "opt_out_url": "https://us.battle.net/support/en/article/30674",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Account Settings > Delete Account. Submit support ticket.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "EA (Electronic Arts)",
+    "domain": "ea.com",
+    "opt_out_url": "https://help.ea.com/en/help/account/information/closing-your-ea-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "EA Help > Account > Close Account. 30-day cooling off.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "PlayStation Network (Sony)",
+    "domain": "playstation.com",
+    "opt_out_url": "https://www.playstation.com/en-us/support/account/close-playstation-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Must contact PlayStation Support. GDPR deletion request via playstation.com/legal/privacy-policy/",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Xbox / Microsoft Gaming",
+    "domain": "xbox.com",
+    "opt_out_url": "https://account.microsoft.com/account/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Close Microsoft Account at account.microsoft.com/account/close. Download data first.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Nintendo",
+    "domain": "nintendo.com",
+    "opt_out_url": "https://accounts.nintendo.com/setting/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Nintendo Account > Settings > Privacy Settings > Delete Account. Must have balance = 0.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Ubisoft",
+    "domain": "ubisoft.com",
+    "opt_out_url": "https://www.ubisoft.com/en-gb/help/article/closing-a-ubisoft-account/000025413",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Management > Security > Close My Account. Or contact support.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "GOG.com",
+    "domain": "gog.com",
+    "opt_out_url": "https://www.gog.com/en/user/settings",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "support@gog.com",
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Email support@gog.com with deletion request. GDPR: privacy@gog.com",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Activision",
+    "domain": "activision.com",
+    "opt_out_url": "https://support.activision.com/en/articles/request-to-delete-your-activision-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Submit deletion request via support portal. Requires unlinking from all platforms first.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Garena",
+    "domain": "garena.com",
+    "opt_out_url": "https://www.garena.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "privacy@garena.com",
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Email privacy@garena.com with GDPR/deletion request.",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Supercell (Clash of Clans)",
+    "domain": "supercell.com",
+    "opt_out_url": "https://supercell.com/en/privacy-policy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "In-game Settings > Help and Support > Account > Delete. Or contact support.supercell.com",
+    "region": "GLOBAL",
+    "sector": "gaming"
+  },
+  {
+    "name": "Netflix",
+    "domain": "netflix.com",
+    "opt_out_url": "https://www.netflix.com/cancelplan",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Cancel Membership. For data deletion: netflix.com/account/getmyinfo",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Spotify",
+    "domain": "spotify.com",
+    "opt_out_url": "https://support.spotify.com/us/article/close-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Submit account closure at support.spotify.com. Data download at spotify.com/account/privacy/",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Amazon Prime Video",
+    "domain": "primevideo.com",
+    "opt_out_url": "https://www.amazon.com/privacy/data-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Cancel Prime: Account > Prime > Cancel. Full account deletion via privacy data request portal.",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Hulu",
+    "domain": "hulu.com",
+    "opt_out_url": "https://help.hulu.com/s/article/cancel-subscription",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Account > Cancel. Data deletion: privacy@hulu.com",
+    "region": "US",
+    "sector": "streaming"
+  },
+  {
+    "name": "Disney+",
+    "domain": "disneyplus.com",
+    "opt_out_url": "https://help.disneyplus.com/hc/articles/360001181252",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Cancel Subscription. Delete account: privacy.thewaltdisneycompany.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Apple TV+",
+    "domain": "tv.apple.com",
+    "opt_out_url": "https://support.apple.com/en-us/HT208286",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Cancel via App Store > Subscriptions. Full Apple ID deletion: privacy.apple.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "HBO Max (Max)",
+    "domain": "max.com",
+    "opt_out_url": "https://help.max.com/us/Answer/Detail/000001674",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Cancel Subscription. Data deletion: privacy@warnermediaprivacy.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Peacock (NBC)",
+    "domain": "peacocktv.com",
+    "opt_out_url": "https://www.peacocktv.com/help/article/how-do-i-delete-my-peacock-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Account Settings > Cancel Plan.",
+    "region": "US",
+    "sector": "streaming"
+  },
+  {
+    "name": "Paramount+",
+    "domain": "paramountplus.com",
+    "opt_out_url": "https://help.paramountplus.com/s/article/How-do-I-delete-my-Paramount-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Manage > Cancel. Delete account via Settings.",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Tidal",
+    "domain": "tidal.com",
+    "opt_out_url": "https://support.tidal.com/hc/en-us/articles/201702911",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account > Subscription > Cancel. Delete account: Settings > Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Deezer",
+    "domain": "deezer.com",
+    "opt_out_url": "https://www.deezer.com/account/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account > Privacy > Delete Your Data. Also email: privacy@deezer.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "SoundCloud",
+    "domain": "soundcloud.com",
+    "opt_out_url": "https://soundcloud.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. GDPR: privacy@soundcloud.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Hotstar (Disney+ Hotstar)",
+    "domain": "hotstar.com",
+    "opt_out_url": "https://www.hotstar.com/in/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Profile > Settings > Delete Account. Or contact: support@hotstar.com",
+    "region": "IN",
+    "sector": "streaming"
+  },
+  {
+    "name": "JioCinema",
+    "domain": "jiocinema.com",
+    "opt_out_url": "https://www.jiocinema.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "support@jiocinema.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Contact Jio support. App: My Account > Delete Account.",
+    "region": "IN",
+    "sector": "streaming"
+  },
+  {
+    "name": "SonyLIV",
+    "domain": "sonyliv.com",
+    "opt_out_url": "https://www.sonyliv.com/settings",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@sonypicturesnetworks.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Settings > Account > Delete. Email privacy@sonypicturesnetworks.com for data deletion.",
+    "region": "IN",
+    "sector": "streaming"
+  },
+  {
+    "name": "Zee5",
+    "domain": "zee5.com",
+    "opt_out_url": "https://www.zee5.com/settings",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@zee5.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Settings > My Profile > Delete Account. Email privacy@zee5.com",
+    "region": "IN",
+    "sector": "streaming"
+  },
+  {
+    "name": "MX Player",
+    "domain": "mxplayer.in",
+    "opt_out_url": "https://www.mxplayer.in/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@mxmedia.io",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Settings > Delete Account. Or email privacy@mxmedia.io",
+    "region": "IN",
+    "sector": "streaming"
+  },
+  {
+    "name": "YouTube Music (Google)",
+    "domain": "music.youtube.com",
+    "opt_out_url": "https://myaccount.google.com/delete-services-or-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Managed via Google Account. Delete YouTube Music history at myactivity.google.com.",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Pandora",
+    "domain": "pandora.com",
+    "opt_out_url": "https://www.pandora.com/settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy > Delete Account. CCPA: privacyportal.onetrust.com",
+    "region": "US",
+    "sector": "streaming"
+  },
+  {
+    "name": "Crunchyroll",
+    "domain": "crunchyroll.com",
+    "opt_out_url": "https://www.crunchyroll.com/acct/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Account Settings > Delete Account. privacy@crunchyroll.com",
+    "region": "GLOBAL",
+    "sector": "streaming"
+  },
+  {
+    "name": "Amazon",
+    "domain": "amazon.com",
+    "opt_out_url": "https://www.amazon.com/privacy/data-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy data request portal. Full account close via privacy data request.",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "eBay",
+    "domain": "ebay.com",
+    "opt_out_url": "https://www.ebay.com/help/account/managing-account/closing-ebay-account?id=4075",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Personally Identifiable Information > Close Account. GDPR: gdpr@ebay.com",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Etsy",
+    "domain": "etsy.com",
+    "opt_out_url": "https://www.etsy.com/your/account/close",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Privacy > Close account. Must resolve open orders first.",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Walmart",
+    "domain": "walmart.com",
+    "opt_out_url": "https://www.walmart.com/account/data-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "CCPA data request portal. Account deletion via Account > Account Settings.",
+    "region": "US",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Alibaba",
+    "domain": "alibaba.com",
+    "opt_out_url": "https://rule.alibaba.com/rule/detail/7383.htm",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account Security > Cancel Account. Or contact: alibabaDPO@alibaba-inc.com",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "AliExpress",
+    "domain": "aliexpress.com",
+    "opt_out_url": "https://customer.aliexpress.com/en/cancel.htm",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account Security > Account Cancellation. Same Alibaba Group account.",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "SHEIN",
+    "domain": "shein.com",
+    "opt_out_url": "https://us.shein.com/Privacy-Center-a-1272.html",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy Center > Delete Account. Or: App > Me > Settings > Account Security > Close Account.",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Temu",
+    "domain": "temu.com",
+    "opt_out_url": "https://www.temu.com/privacy-and-cookie-policy.html",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "App: Profile > Settings > Account Security > Delete Account. Also email: legal@temu.com",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Wish",
+    "domain": "wish.com",
+    "opt_out_url": "https://www.wish.com/settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Privacy > Delete Account. GDPR: privacy@wish.com",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Flipkart",
+    "domain": "flipkart.com",
+    "opt_out_url": "https://www.flipkart.com/s/data-protection-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Submit data deletion request at flipkart.com/s/data-protection-request.",
+    "region": "IN",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Meesho",
+    "domain": "meesho.com",
+    "opt_out_url": "https://meesho.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "grievance.officer@meesho.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Contact grievance officer at grievance.officer@meesho.com. App: Profile > Delete Account.",
+    "region": "IN",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Myntra",
+    "domain": "myntra.com",
+    "opt_out_url": "https://www.myntra.com/help",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Profile > Settings > Delete Account or contact support. privacy@myntra.com",
+    "region": "IN",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Nykaa",
+    "domain": "nykaa.com",
+    "opt_out_url": "https://www.nykaa.com/sp/account/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "grievance@nykaa.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email grievance@nykaa.com. App: Account > Privacy Settings.",
+    "region": "IN",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Target",
+    "domain": "target.com",
+    "opt_out_url": "https://www.target.com/c/privacy/-/N-4wq1v",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Privacy Center > Data Requests. Account deletion: Account > Profile > Delete Account.",
+    "region": "US",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Shopify (stores)",
+    "domain": "shopify.com",
+    "opt_out_url": "https://help.shopify.com/en/manual/your-account/close-store",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Close Store. Customer data deletion via privacy@shopify.com",
+    "region": "GLOBAL",
+    "sector": "ecommerce"
+  },
+  {
+    "name": "Swiggy",
+    "domain": "swiggy.com",
+    "opt_out_url": "https://www.swiggy.com/help",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Help > Account Issues > Delete Account. Or email: grievances@swiggy.in",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Zomato",
+    "domain": "zomato.com",
+    "opt_out_url": "https://www.zomato.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Account > Settings > Delete Account. privacy@zomato.com",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "DoorDash",
+    "domain": "doordash.com",
+    "opt_out_url": "https://help.doordash.com/consumers/s/article/How-do-I-delete-my-DoorDash-consumer-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Account > Account Details > Delete Account. CCPA: privacyportal.onetrust.com",
+    "region": "US",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Uber Eats",
+    "domain": "ubereats.com",
+    "opt_out_url": "https://privacy.uber.com/privacy/requestform",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Uber Privacy Request form. App: Account > Settings > Privacy Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Grubhub",
+    "domain": "grubhub.com",
+    "opt_out_url": "https://www.grubhub.com/help/contact-us",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Contact Support to request account deletion. CCPA: privacy@grubhub.com",
+    "region": "US",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Deliveroo",
+    "domain": "deliveroo.com",
+    "opt_out_url": "https://deliveroo.co.uk/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Privacy portal: privacyportal.onetrust.com. App: Account > Delete Account.",
+    "region": "EU",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Instacart",
+    "domain": "instacart.com",
+    "opt_out_url": "https://www.instacart.com/accounts/delete_account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Direct deletion link. CCPA: instacart.com/privacy",
+    "region": "US",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "BigBasket",
+    "domain": "bigbasket.com",
+    "opt_out_url": "https://www.bigbasket.com/privacy-policy/",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "dpo@bigbasket.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email dpo@bigbasket.com for data deletion. App: Account > Settings > Delete Account.",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Blinkit (Grofers)",
+    "domain": "blinkit.com",
+    "opt_out_url": "https://blinkit.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "grievance@blinkit.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Settings > Delete Account or contact grievance@blinkit.com.",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Zepto",
+    "domain": "zeptonow.com",
+    "opt_out_url": "https://www.zeptonow.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@zeptonow.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Delete Account or email privacy@zeptonow.com.",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Dunzo",
+    "domain": "dunzo.com",
+    "opt_out_url": "https://www.dunzo.com/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@dunzo.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@dunzo.in for data deletion request.",
+    "region": "IN",
+    "sector": "food_delivery"
+  },
+  {
+    "name": "Airbnb",
+    "domain": "airbnb.com",
+    "opt_out_url": "https://www.airbnb.com/help/article/1241",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. GDPR: airbnb.co.uk/help/article/2273",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "Booking.com",
+    "domain": "booking.com",
+    "opt_out_url": "https://account.booking.com/settings/account-deletion",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Direct link to account deletion.",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "Expedia",
+    "domain": "expedia.com",
+    "opt_out_url": "https://www.expedia.com/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy portal: privacyportal.onetrust.com/expedia. Account > Close Account.",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "TripAdvisor",
+    "domain": "tripadvisor.com",
+    "opt_out_url": "https://www.tripadvisor.com/settings/deleteAccount",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "Hotels.com",
+    "domain": "hotels.com",
+    "opt_out_url": "https://www.hotels.com/customer_care/privacy.html",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Same privacy portal as Expedia.",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "MakeMyTrip",
+    "domain": "makemytrip.com",
+    "opt_out_url": "https://www.makemytrip.com/legal/privacy_policy.html",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@makemytrip.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@makemytrip.com. App: Profile > Settings > Manage Account.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "OYO",
+    "domain": "oyorooms.com",
+    "opt_out_url": "https://www.oyorooms.com/terms/privacy-policy/",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@oyorooms.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@oyorooms.com. App: Profile > Account Settings > Delete Account.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "Uber",
+    "domain": "uber.com",
+    "opt_out_url": "https://privacy.uber.com/privacy/requestform",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA",
+      "DPDP"
+    ],
+    "notes": "Privacy portal for data deletion. App: Account > Settings > Privacy Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "travel"
+  },
+  {
+    "name": "Ola",
+    "domain": "olacabs.com",
+    "opt_out_url": "https://www.olacabs.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@olacabs.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@olacabs.com. App: Profile > Help > Privacy.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "Lyft",
+    "domain": "lyft.com",
+    "opt_out_url": "https://www.lyft.com/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Privacy portal: privacyportal.onetrust.com/lyft. App: Account > Delete Account.",
+    "region": "US",
+    "sector": "travel"
+  },
+  {
+    "name": "Rapido",
+    "domain": "rapido.bike",
+    "opt_out_url": "https://www.rapido.bike/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "support@rapido.bike",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Contact support@rapido.bike for deletion. App: Profile > Settings > Delete Account.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "IRCTC",
+    "domain": "irctc.co.in",
+    "opt_out_url": "https://www.irctc.co.in/nget/train-search",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "My Account > Deactivate Account. Or email: care@irctc.co.in. Data is government-held.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "BookMyShow",
+    "domain": "bookmyshow.com",
+    "opt_out_url": "https://in.bookmyshow.com/info/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@bookmyshow.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@bookmyshow.com for data deletion. App: Account > Delete Account.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "IndiGo",
+    "domain": "goindigo.in",
+    "opt_out_url": "https://www.goindigo.in/privacy.html",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@goindigo.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@goindigo.in for data deletion.",
+    "region": "IN",
+    "sector": "travel"
+  },
+  {
+    "name": "PayPal",
+    "domain": "paypal.com",
+    "opt_out_url": "https://www.paypal.com/myaccount/privacy/privacyhub",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy Hub > Close Account. Note: closed accounts retained for legal compliance 5 years.",
+    "region": "GLOBAL",
+    "sector": "fintech"
+  },
+  {
+    "name": "Venmo (PayPal)",
+    "domain": "venmo.com",
+    "opt_out_url": "https://help.venmo.com/hc/en-us/articles/360027716754",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Settings > Close Venmo Account.",
+    "region": "US",
+    "sector": "fintech"
+  },
+  {
+    "name": "Cash App (Block)",
+    "domain": "cash.app",
+    "opt_out_url": "https://cash.app/help/us/en-us/5191",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "App: Profile > Support > Close Account. CCPA: privacy@squareup.com",
+    "region": "US",
+    "sector": "fintech"
+  },
+  {
+    "name": "Revolut",
+    "domain": "revolut.com",
+    "opt_out_url": "https://www.revolut.com/legal/privacy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "App: Profile > Account > Close Account. GDPR erasure: dpo@revolut.com",
+    "region": "EU",
+    "sector": "fintech"
+  },
+  {
+    "name": "Robinhood",
+    "domain": "robinhood.com",
+    "opt_out_url": "https://robinhood.com/us/en/support/articles/how-do-i-close-my-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Must liquidate all assets first. Account > Settings > Close Account.",
+    "region": "US",
+    "sector": "fintech"
+  },
+  {
+    "name": "Coinbase",
+    "domain": "coinbase.com",
+    "opt_out_url": "https://help.coinbase.com/en/coinbase/privacy-and-security/data-privacy/how-do-i-delete-my-coinbase-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Security > Close Account. Retained for AML compliance 5 years.",
+    "region": "GLOBAL",
+    "sector": "fintech"
+  },
+  {
+    "name": "Paytm",
+    "domain": "paytm.com",
+    "opt_out_url": "https://paytm.com/accounts/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Direct delete URL. Must have zero balance.",
+    "region": "IN",
+    "sector": "fintech"
+  },
+  {
+    "name": "PhonePe",
+    "domain": "phonepe.com",
+    "opt_out_url": "https://www.phonepe.com/app-privacy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Help > Privacy Issues > Delete Account. Or email: grievance@phonepe.com",
+    "region": "IN",
+    "sector": "fintech"
+  },
+  {
+    "name": "Google Pay (GPay)",
+    "domain": "pay.google.com",
+    "opt_out_url": "https://myaccount.google.com/delete-services-or-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA",
+      "DPDP"
+    ],
+    "notes": "Managed via Google Account. App: Profile > Privacy & Security > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "fintech"
+  },
+  {
+    "name": "CRED",
+    "domain": "cred.club",
+    "opt_out_url": "https://cred.club/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@cred.club",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Settings > Delete Account. Or email privacy@cred.club",
+    "region": "IN",
+    "sector": "fintech"
+  },
+  {
+    "name": "Groww",
+    "domain": "groww.in",
+    "opt_out_url": "https://groww.in/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "grievance@groww.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Must deactivate investments first. Email grievance@groww.in or contact SEBI if issues.",
+    "region": "IN",
+    "sector": "fintech"
+  },
+  {
+    "name": "Zerodha",
+    "domain": "zerodha.com",
+    "opt_out_url": "https://zerodha.com/verified-accounts/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Account closure requires closing all open positions and submitting closure form.",
+    "region": "IN",
+    "sector": "fintech"
+  },
+  {
+    "name": "Stripe",
+    "domain": "stripe.com",
+    "opt_out_url": "https://support.stripe.com/contact/email",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "privacy@stripe.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Contact Stripe support or email privacy@stripe.com.",
+    "region": "GLOBAL",
+    "sector": "fintech"
+  },
+  {
+    "name": "Binance",
+    "domain": "binance.com",
+    "opt_out_url": "https://www.binance.com/en/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account > Profile > Account Security > Disable Account.",
+    "region": "GLOBAL",
+    "sector": "fintech"
+  },
+  {
+    "name": "Google (Full Account)",
+    "domain": "google.com",
+    "opt_out_url": "https://myaccount.google.com/delete-services-or-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Delete individual Google services or entire account. Data export: takeout.google.com",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Microsoft (Full Account)",
+    "domain": "microsoft.com",
+    "opt_out_url": "https://account.microsoft.com/account/close",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Closes all Microsoft services. Privacy dashboard: account.microsoft.com/privacy",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Slack",
+    "domain": "slack.com",
+    "opt_out_url": "https://slack.com/intl/en-in/help/articles/203953187",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Users can only deactivate; workspace owners must delete. GDPR: privacy@slack.com",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Notion",
+    "domain": "notion.so",
+    "opt_out_url": "https://www.notion.so/my-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Danger Zone > Delete My Account. GDPR: privacy@makenotion.com",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Trello (Atlassian)",
+    "domain": "trello.com",
+    "opt_out_url": "https://trello.com/your-account/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Settings > Account > Deactivate Account. Privacy: privacy@atlassian.com",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Zoom",
+    "domain": "zoom.us",
+    "opt_out_url": "https://zoom.us/profile/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Account Management > Terminate My Account.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Dropbox",
+    "domain": "dropbox.com",
+    "opt_out_url": "https://www.dropbox.com/account/#account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Evernote",
+    "domain": "evernote.com",
+    "opt_out_url": "https://www.evernote.com/secure/DeleteAccount.action",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Direct deletion link. Export notes first.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Asana",
+    "domain": "asana.com",
+    "opt_out_url": "https://app.asana.com/api/1.0/users/me/deleteUser",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Settings > Deactivate Account. Org admins can permanently delete.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Jira / Confluence (Atlassian)",
+    "domain": "atlassian.com",
+    "opt_out_url": "https://id.atlassian.com/manage-profile/delete-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Atlassian Account > Profile > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Monday.com",
+    "domain": "monday.com",
+    "opt_out_url": "https://monday.com/l/privacy/privacy-policy/",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@monday.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Submit request to privacy@monday.com. Account > Admin > Account Deletion.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Mailchimp",
+    "domain": "mailchimp.com",
+    "opt_out_url": "https://mailchimp.com/legal/privacy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Settings > Account Name > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "HubSpot",
+    "domain": "hubspot.com",
+    "opt_out_url": "https://legal.hubspot.com/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "privacy@hubspot.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Delete Account. Contact privacy@hubspot.com for GDPR/CCPA erasure.",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Salesforce",
+    "domain": "salesforce.com",
+    "opt_out_url": "https://www.salesforce.com/form/gdpr/gdpr-request/",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "privacy@salesforce.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "GDPR portal or email privacy@salesforce.com",
+    "region": "GLOBAL",
+    "sector": "productivity"
+  },
+  {
+    "name": "Fitbit (Google)",
+    "domain": "fitbit.com",
+    "opt_out_url": "https://www.fitbit.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "fitbit.com/settings/account > Manage Data > Delete Account. Now managed by Google.",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "MyFitnessPal",
+    "domain": "myfitnesspal.com",
+    "opt_out_url": "https://www.myfitnesspal.com/account/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Direct deletion page. GDPR/CCPA: privacyportal.onetrust.com",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Strava",
+    "domain": "strava.com",
+    "opt_out_url": "https://www.strava.com/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > My Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Calm",
+    "domain": "calm.com",
+    "opt_out_url": "https://support.calm.com/hc/en-us/articles/360002770174",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "App: Profile > Settings > Delete Account. Or: privacy@calm.com",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Headspace",
+    "domain": "headspace.com",
+    "opt_out_url": "https://help.headspace.com/hc/en-us/articles/207583715",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Delete Account. Or: privacy@headspace.com",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Apple Health (Apple ID)",
+    "domain": "apple.com",
+    "opt_out_url": "https://privacy.apple.com",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy portal at privacy.apple.com. Can request data deletion or full Apple ID closure.",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "1mg (Tata Health)",
+    "domain": "1mg.com",
+    "opt_out_url": "https://www.1mg.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@1mg.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@1mg.com. App: Account > Profile > Delete Account.",
+    "region": "IN",
+    "sector": "health"
+  },
+  {
+    "name": "PharmEasy",
+    "domain": "pharmeasy.in",
+    "opt_out_url": "https://pharmeasy.in/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@pharmeasy.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@pharmeasy.in for data deletion. App: Profile > Settings > Delete Account.",
+    "region": "IN",
+    "sector": "health"
+  },
+  {
+    "name": "Garmin Connect",
+    "domain": "garmin.com",
+    "opt_out_url": "https://www.garmin.com/en-US/account/profile/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Noom",
+    "domain": "noom.com",
+    "opt_out_url": "https://web.noom.com/support/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Contact support. GDPR: privacy@noom.com",
+    "region": "GLOBAL",
+    "sector": "health"
+  },
+  {
+    "name": "Coursera",
+    "domain": "coursera.org",
+    "opt_out_url": "https://www.coursera.org/account/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Close Account.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "Udemy",
+    "domain": "udemy.com",
+    "opt_out_url": "https://www.udemy.com/user/edit-account/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Security > Close Account.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "Duolingo",
+    "domain": "duolingo.com",
+    "opt_out_url": "https://www.duolingo.com/settings/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "Khan Academy",
+    "domain": "khanacademy.org",
+    "opt_out_url": "https://www.khanacademy.org/settings/delete-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "COPPA",
+      "GDPR"
+    ],
+    "notes": "Settings > Delete Account. GDPR/COPPA: privacy@khanacademy.org",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "edX (2U)",
+    "domain": "edx.org",
+    "opt_out_url": "https://www.edx.org/account/settings#retirement",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "BYJU'S",
+    "domain": "byjus.com",
+    "opt_out_url": "https://byjus.com/privacy-policy/",
+    "opt_out_method": "EMAIL",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "email_endpoint": "dpo@byjus.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email dpo@byjus.com for data deletion. App: Profile > Settings > Delete Account.",
+    "region": "IN",
+    "sector": "education"
+  },
+  {
+    "name": "Unacademy",
+    "domain": "unacademy.com",
+    "opt_out_url": "https://unacademy.com/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@unacademy.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@unacademy.com. App: Profile > Settings > Delete Account.",
+    "region": "IN",
+    "sector": "education"
+  },
+  {
+    "name": "Skillshare",
+    "domain": "skillshare.com",
+    "opt_out_url": "https://www.skillshare.com/settings/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "Chegg",
+    "domain": "chegg.com",
+    "opt_out_url": "https://www.chegg.com/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Privacy > Delete Account or submit CCPA request.",
+    "region": "GLOBAL",
+    "sector": "education"
+  },
+  {
+    "name": "Jio (Reliance)",
+    "domain": "jio.com",
+    "opt_out_url": "https://www.jio.com/en-in/privacy-policy",
+    "opt_out_method": "PHONE",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Call Jio helpline 199 or MyJio App > Settings > Account > Delete. Government ID required.",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Airtel",
+    "domain": "airtel.in",
+    "opt_out_url": "https://www.airtel.in/privacy-policy",
+    "opt_out_method": "PHONE",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Call 121 or use Airtel Thanks app. Data deletion via privacy@airtel.com",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Truecaller",
+    "domain": "truecaller.com",
+    "opt_out_url": "https://www.truecaller.com/unlisting",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "DPDP",
+      "GDPR"
+    ],
+    "notes": "Unlist your number at truecaller.com/unlisting WITHOUT creating an account. Also deactivate via App > Settings > Privacy > Deactivate Account.",
+    "region": "GLOBAL",
+    "sector": "india_apps"
+  },
+  {
+    "name": "NoBroker",
+    "domain": "nobroker.in",
+    "opt_out_url": "https://www.nobroker.in/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@nobroker.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@nobroker.in. App: Profile > Delete Account.",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Housing.com",
+    "domain": "housing.com",
+    "opt_out_url": "https://housing.com/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@housing.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@housing.com for data deletion.",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Porter",
+    "domain": "porter.in",
+    "opt_out_url": "https://porter.in/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "support@porter.in",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email support@porter.in for account deletion.",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Delhivery",
+    "domain": "delhivery.com",
+    "opt_out_url": "https://www.delhivery.com/privacy-policy.html",
+    "opt_out_method": "EMAIL",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "email_endpoint": "privacy@delhivery.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "Email privacy@delhivery.com for data deletion.",
+    "region": "IN",
+    "sector": "india_apps"
+  },
+  {
+    "name": "Spokeo",
+    "domain": "spokeo.com",
+    "opt_out_url": "https://www.spokeo.com/optout",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Search your name, click listing, use opt-out link. Requires email verification.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Whitepages",
+    "domain": "whitepages.com",
+    "opt_out_url": "https://www.whitepages.com/suppression_requests",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Submit suppression request. Requires phone verification. Takes 24-72 hours.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "BeenVerified",
+    "domain": "beenverified.com",
+    "opt_out_url": "https://www.beenverified.com/app/optout/search",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Search your name, click Opt Out. Email verification required. Re-check quarterly.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Intelius",
+    "domain": "intelius.com",
+    "opt_out_url": "https://www.intelius.com/opt-out",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Submit opt-out form. Phone number verification required.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Radaris",
+    "domain": "radaris.com",
+    "opt_out_url": "https://radaris.com/control/privacy",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "requires_id": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Must create account to opt out. Notoriously difficult to remove.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "FastPeopleSearch",
+    "domain": "fastpeoplesearch.com",
+    "opt_out_url": "https://www.fastpeoplesearch.com/removal",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Direct removal page. Locate your record and submit removal. Quick (hours).",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "MyLife",
+    "domain": "mylife.com",
+    "opt_out_url": "https://www.mylife.com/ccpa/index.pubview",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "CCPA portal for removal. May require phone call to 1-888-704-1900. Very persistent re-ingestion.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "PeopleFinder",
+    "domain": "peoplefinder.com",
+    "opt_out_url": "https://www.peoplefinder.com/optout.php",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Submit opt-out. Requires email verification.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "TruthFinder",
+    "domain": "truthfinder.com",
+    "opt_out_url": "https://www.truthfinder.com/opt-out/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Search your record and opt out. Email verification required.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Instant Checkmate",
+    "domain": "instantcheckmate.com",
+    "opt_out_url": "https://www.instantcheckmate.com/opt-out/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Direct opt-out form. Email verification required.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "US Search",
+    "domain": "ussearch.com",
+    "opt_out_url": "https://www.ussearch.com/opt-out/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Submit opt-out. Email verification required.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Acxiom",
+    "domain": "acxiom.com",
+    "opt_out_url": "https://isapps.acxiom.com/optout/optout.aspx",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA",
+      "GDPR"
+    ],
+    "notes": "OptOut portal. Also: infobase.acxiom.com to view/update marketing data.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "LexisNexis",
+    "domain": "lexisnexis.com",
+    "opt_out_url": "https://optout.lexisnexis.com/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": false,
+    "requires_id": true,
+    "legal_basis": [
+      "CCPA",
+      "GDPR"
+    ],
+    "notes": "Submit suppression request. Requires copy of government ID for verification.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Epsilon (Conversant)",
+    "domain": "epsilon.com",
+    "opt_out_url": "https://www.epsilon.com/privacy/data-subject-rights-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA",
+      "GDPR"
+    ],
+    "notes": "Data Subject Rights Request form for deletion/opt-out.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "CoreLogic",
+    "domain": "corelogic.com",
+    "opt_out_url": "https://optout.corelogic.com/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": false,
+    "requires_id": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Submit suppression request. Processes property, financial data.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Equifax",
+    "domain": "equifax.com",
+    "opt_out_url": "https://www.equifax.com/personal/credit-report-services/credit-freeze/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": false,
+    "requires_id": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Freeze credit to limit data sharing. Opt out of marketing at optoutprescreen.com",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Experian",
+    "domain": "experian.com",
+    "opt_out_url": "https://www.experian.com/privacy/opting_out.html",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": false,
+    "requires_id": true,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Opt out of marketing data sales. Credit freeze also available.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "TransUnion",
+    "domain": "transunion.com",
+    "opt_out_url": "https://service.transunion.com/dss/ccpa_optOut.page",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "CCPA opt-out portal. Also freeze credit at transunion.com.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "ZoomInfo",
+    "domain": "zoominfo.com",
+    "opt_out_url": "https://www.zoominfo.com/about/privacy/privacy-center",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Privacy Center > Opt Out. Used extensively for B2B contact data.",
+    "region": "GLOBAL",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Hunter.io",
+    "domain": "hunter.io",
+    "opt_out_url": "https://hunter.io/privacy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "email_endpoint": "privacy@hunter.io",
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Email privacy@hunter.io with your email address and removal request.",
+    "region": "GLOBAL",
+    "sector": "data_broker"
+  },
+  {
+    "name": "PeopleSmart",
+    "domain": "peoplesmart.com",
+    "opt_out_url": "https://www.peoplesmart.com/optout-go",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Direct opt-out link. Email verification required.",
+    "region": "US",
+    "sector": "data_broker"
+  },
+  {
+    "name": "Google Drive / Google One",
+    "domain": "drive.google.com",
+    "opt_out_url": "https://myaccount.google.com/delete-services-or-account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Delete Google Drive data via myaccount.google.com. Download data at takeout.google.com first.",
+    "region": "GLOBAL",
+    "sector": "cloud_storage"
+  },
+  {
+    "name": "iCloud (Apple)",
+    "domain": "icloud.com",
+    "opt_out_url": "https://privacy.apple.com",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Delete Apple ID at privacy.apple.com or appleid.apple.com.",
+    "region": "GLOBAL",
+    "sector": "cloud_storage"
+  },
+  {
+    "name": "OneDrive (Microsoft)",
+    "domain": "onedrive.com",
+    "opt_out_url": "https://account.microsoft.com/account/close",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Managed via Microsoft Account closure.",
+    "region": "GLOBAL",
+    "sector": "cloud_storage"
+  },
+  {
+    "name": "Box",
+    "domain": "box.com",
+    "opt_out_url": "https://app.box.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account Settings > Delete Account. GDPR: privacy@box.com",
+    "region": "GLOBAL",
+    "sector": "cloud_storage"
+  },
+  {
+    "name": "Mega.nz",
+    "domain": "mega.nz",
+    "opt_out_url": "https://mega.nz/fm/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Account > Cancel Account. Warning: encrypted files permanently lost.",
+    "region": "GLOBAL",
+    "sector": "cloud_storage"
+  },
+  {
+    "name": "Signal",
+    "domain": "signal.org",
+    "opt_out_url": "https://support.signal.org/hc/en-us/articles/360007059752",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Account > Delete Account. All messages wiped. Minimal data stored by Signal.",
+    "region": "GLOBAL",
+    "sector": "messaging"
+  },
+  {
+    "name": "Viber",
+    "domain": "viber.com",
+    "opt_out_url": "https://www.viber.com/en/terms/viber-privacy-policy/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy > Delete Viber account. GDPR: privacy@viber.com",
+    "region": "GLOBAL",
+    "sector": "messaging"
+  },
+  {
+    "name": "iMessage deregister",
+    "domain": "selfsolve.apple.com",
+    "opt_out_url": "https://selfsolve.apple.com/deregister-imessage",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Deregister your phone number from iMessage without deleting Apple ID.",
+    "region": "GLOBAL",
+    "sector": "messaging"
+  },
+  {
+    "name": "New York Times",
+    "domain": "nytimes.com",
+    "opt_out_url": "https://www.nytimes.com/data-subject-request",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Data Subject Request form. Account deletion: Account > Settings > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "news_media"
+  },
+  {
+    "name": "The Guardian",
+    "domain": "theguardian.com",
+    "opt_out_url": "https://www.theguardian.com/help/privacy-settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Account > Privacy Settings > Delete Account. GDPR: dataprotection@theguardian.com",
+    "region": "EU",
+    "sector": "news_media"
+  },
+  {
+    "name": "The Washington Post",
+    "domain": "washingtonpost.com",
+    "opt_out_url": "https://www.washingtonpost.com/my-post/data",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "My Post > Data > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "news_media"
+  },
+  {
+    "name": "Inshorts",
+    "domain": "inshorts.com",
+    "opt_out_url": "https://inshorts.com/en/privacy-policy",
+    "opt_out_method": "EMAIL",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "email_endpoint": "privacy@inshorts.com",
+    "legal_basis": [
+      "DPDP"
+    ],
+    "notes": "App: Profile > Settings > Delete Account. Or email privacy@inshorts.com",
+    "region": "IN",
+    "sector": "news_media"
+  },
+  {
+    "name": "Google Ads / DoubleClick",
+    "domain": "ads.google.com",
+    "opt_out_url": "https://adssettings.google.com/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Opt out of personalized ads via adssettings.google.com. Also: youradchoices.com",
+    "region": "GLOBAL",
+    "sector": "advertising"
+  },
+  {
+    "name": "Meta Ads (Facebook/Instagram)",
+    "domain": "facebook.com/ads",
+    "opt_out_url": "https://www.facebook.com/ads/preferences/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": false,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Ad Preferences > Off-Facebook activity. Also NAI optout: networkadvertising.org",
+    "region": "GLOBAL",
+    "sector": "advertising"
+  },
+  {
+    "name": "Amazon Advertising",
+    "domain": "advertising.amazon.com",
+    "opt_out_url": "https://www.amazon.com/adprefs",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Opt out of interest-based ads from Amazon and its partners.",
+    "region": "GLOBAL",
+    "sector": "advertising"
+  },
+  {
+    "name": "Oracle Advertising (BlueKai)",
+    "domain": "oracle.com",
+    "opt_out_url": "https://datacloudoptout.oracle.com/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA",
+      "GDPR"
+    ],
+    "notes": "Opt out of Oracle BlueKai DMP.",
+    "region": "GLOBAL",
+    "sector": "advertising"
+  },
+  {
+    "name": "NAI (Network Advertising Initiative)",
+    "domain": "networkadvertising.org",
+    "opt_out_url": "https://optout.networkadvertising.org/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "Opt out of 100+ ad networks at once. Cookie-based, needs re-opt-out if cookies cleared.",
+    "region": "US",
+    "sector": "advertising"
+  },
+  {
+    "name": "DAA (Digital Advertising Alliance)",
+    "domain": "aboutads.info",
+    "opt_out_url": "https://optout.aboutads.info/",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": false,
+    "legal_basis": [
+      "CCPA"
+    ],
+    "notes": "YourAdChoices opt-out for participating ad networks. Global version: youronlinechoices.eu",
+    "region": "GLOBAL",
+    "sector": "advertising"
+  },
+  {
+    "name": "OnlyFans",
+    "domain": "onlyfans.com",
+    "opt_out_url": "https://onlyfans.com/my/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR"
+    ],
+    "notes": "Settings > Account > Delete Account. All subscriptions must be cancelled first.",
+    "region": "GLOBAL",
+    "sector": "content"
+  },
+  {
+    "name": "Patreon",
+    "domain": "patreon.com",
+    "opt_out_url": "https://www.patreon.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. privacy@patreon.com",
+    "region": "GLOBAL",
+    "sector": "content"
+  },
+  {
+    "name": "Behance (Adobe)",
+    "domain": "behance.net",
+    "opt_out_url": "https://www.behance.net/accountsettings/delete",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Delete Account. Managed via Adobe ID.",
+    "region": "GLOBAL",
+    "sector": "content"
+  },
+  {
+    "name": "Dribbble",
+    "domain": "dribbble.com",
+    "opt_out_url": "https://dribbble.com/account/edit",
+    "opt_out_method": "EMAIL",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "email_endpoint": "support@dribbble.com",
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Email support@dribbble.com requesting account deletion.",
+    "region": "GLOBAL",
+    "sector": "content"
+  },
+  {
+    "name": "Fiverr",
+    "domain": "fiverr.com",
+    "opt_out_url": "https://www.fiverr.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Account > Deactivate. Complete all orders first.",
+    "region": "GLOBAL",
+    "sector": "freelance"
+  },
+  {
+    "name": "Upwork",
+    "domain": "upwork.com",
+    "opt_out_url": "https://www.upwork.com/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "HARD",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Account > Settings > Privacy > Close Account. Must complete/cancel all contracts first.",
+    "region": "GLOBAL",
+    "sector": "freelance"
+  },
+  {
+    "name": "Freelancer.com",
+    "domain": "freelancer.com",
+    "opt_out_url": "https://www.freelancer.com/support/questions/14900097",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "MEDIUM",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Privacy > Request Account Deletion.",
+    "region": "GLOBAL",
+    "sector": "freelance"
+  },
+  {
+    "name": "LastPass",
+    "domain": "lastpass.com",
+    "opt_out_url": "https://lastpass.com/delete_account.php",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Direct deletion URL. Export vault data first.",
+    "region": "GLOBAL",
+    "sector": "security"
+  },
+  {
+    "name": "1Password",
+    "domain": "1password.com",
+    "opt_out_url": "https://my.1password.com/profile",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Profile > Delete Account. Export data first.",
+    "region": "GLOBAL",
+    "sector": "security"
+  },
+  {
+    "name": "Bitwarden",
+    "domain": "bitwarden.com",
+    "opt_out_url": "https://vault.bitwarden.com/#/settings/account",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Danger Zone > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "security"
+  },
+  {
+    "name": "Dashlane",
+    "domain": "dashlane.com",
+    "opt_out_url": "https://app.dashlane.com/settings",
+    "opt_out_method": "WEB_FORM",
+    "difficulty": "EASY",
+    "requires_account": true,
+    "legal_basis": [
+      "GDPR",
+      "CCPA"
+    ],
+    "notes": "Settings > Danger Zone > Delete Account.",
+    "region": "GLOBAL",
+    "sector": "security"
+  }
+]
